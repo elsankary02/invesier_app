@@ -4,7 +4,6 @@ import 'package:auto_route/auto_route.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:image_picker/image_picker.dart';
-import 'package:invesier/core/constant/app_text_theme.dart';
 import 'package:top_snackbar_flutter/custom_snack_bar.dart';
 import 'package:top_snackbar_flutter/top_snack_bar.dart';
 
@@ -15,6 +14,7 @@ import '../../../../core/components/custom_tap_richtext.dart';
 import '../../../../core/components/custom_text_form_field.dart';
 import '../../../../core/constant/app_colors.dart';
 import '../../../../core/constant/app_strings.dart';
+import '../../../../core/constant/app_text_theme.dart';
 import '../../../../core/extension/extension.dart';
 import '../../../../core/func/show_top_snack_bar.dart';
 import '../../../../core/router/router.dart';

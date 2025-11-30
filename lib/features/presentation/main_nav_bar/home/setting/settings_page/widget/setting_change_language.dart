@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:invesier/core/constant/app_text_theme.dart';
 
 import '../../../../../../../core/constant/app_colors.dart';
 import '../../../../../../../core/constant/app_enums.dart';
+import '../../../../../../../core/constant/app_text_theme.dart';
 import '../../../../../../../core/extension/extension.dart';
 import '../../../../../../data/providers/localization_provider.dart';
 import '../../../../../../data/providers/provider.dart';

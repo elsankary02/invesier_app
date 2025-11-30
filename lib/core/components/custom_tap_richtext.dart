@@ -1,6 +1,7 @@
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
-import 'package:invesier/core/constant/app_text_theme.dart';
+
+import '../constant/app_text_theme.dart';
 
 class CustomTapRichText extends StatelessWidget {
   final String textSpanOne, textSpanTwo;

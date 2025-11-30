@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:invesier/core/constant/app_text_theme.dart';
 
+import '../constant/app_text_theme.dart';
 import '../extension/extension.dart';
 
 class CustomInkwelButtonWidget extends StatelessWidget {

@@ -3,12 +3,12 @@ import 'package:flutter/material.dart';
 import 'package:flutter_phoenix/flutter_phoenix.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_svg/flutter_svg.dart';
-import 'package:invesier/core/constant/app_text_theme.dart';
 
 import '../../../../../../../core/components/custom_appbar_widget.dart';
 import '../../../../../../../core/constant/app_colors.dart';
 import '../../../../../../../core/constant/app_strings.dart';
 import '../../../../../../../core/constant/app_svgs.dart';
+import '../../../../../../../core/constant/app_text_theme.dart';
 import '../../../../../../../core/extension/extension.dart';
 import '../../../../../../../core/func/show_top_snack_bar.dart';
 import '../../../../../../../core/router/router.dart';

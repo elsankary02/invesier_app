@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:invesier/core/constant/app_text_theme.dart';
+import '../constant/app_text_theme.dart';
 import 'package:pinput/pinput.dart';
 
 import '../constant/app_colors.dart';

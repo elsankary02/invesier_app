@@ -1,11 +1,11 @@
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';
-import 'package:invesier/core/constant/app_text_theme.dart';
 
 import '../constant/app_colors.dart';
 import '../constant/app_images.dart';
 import '../constant/app_svgs.dart';
+import '../constant/app_text_theme.dart';
 import '../extension/extension.dart';
 import '../func/get_time_ago.dart';
 import 'custom_circuler_progress.dart';

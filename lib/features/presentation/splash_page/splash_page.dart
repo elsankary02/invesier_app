@@ -1,8 +1,8 @@
 import 'package:auto_route/auto_route.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:invesier/core/constant/app_enums.dart';
-import 'package:invesier/features/data/providers/localization_provider.dart';
+import '../../../core/constant/app_enums.dart';
+import '../../data/providers/localization_provider.dart';
 
 import '../../../core/constant/app_colors.dart';
 import '../../../core/constant/app_images.dart';

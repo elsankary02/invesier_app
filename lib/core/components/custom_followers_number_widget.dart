@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:invesier/core/constant/app_text_theme.dart';
 
 import '../constant/app_colors.dart';
+import '../constant/app_text_theme.dart';
 
 class CustomFollowersNumberWidget extends StatelessWidget {
   final String title;

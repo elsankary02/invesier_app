@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:invesier/core/constant/app_text_theme.dart';
 import 'package:lottie/lottie.dart';
 
+import '../../../../core/constant/app_text_theme.dart';
 import '../../../../core/extension/extension.dart';
 import '../../../data/models/onboarding_model.dart';
 

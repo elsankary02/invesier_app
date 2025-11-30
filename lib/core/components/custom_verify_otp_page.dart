@@ -3,13 +3,13 @@ import 'dart:async';
 import 'package:auto_route/auto_route.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:invesier/core/constant/app_text_theme.dart';
 
 import '../../features/data/providers/post/resend_otp_provider.dart';
 import '../../features/data/providers/post/verify_otp_provider.dart';
 import '../../features/presentation/signup_page/widget/signup_rich_text_widget.dart';
 import '../constant/app_colors.dart';
 import '../constant/app_enums.dart';
+import '../constant/app_text_theme.dart';
 import '../extension/extension.dart';
 import '../func/show_top_snack_bar.dart';
 import '../router/router.dart';

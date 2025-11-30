@@ -1,7 +1,7 @@
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
-import 'package:invesier/core/constant/app_text_theme.dart';
 
+import '../../../../core/constant/app_text_theme.dart';
 import '../../../../core/extension/extension.dart';
 
 class SignUpRichTextWidget extends StatelessWidget {
