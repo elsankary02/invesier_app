@@ -18,7 +18,3 @@
 * **Navigation:** Modular routing for smooth transitions between investment screens.
 * **UI Components:** Custom charts and financial data tables.
 
-# 📦 Installation
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/elsankry02/invesier_app.git](https://github.com/elsankry02/invesier_app.git)
