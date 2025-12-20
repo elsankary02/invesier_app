@@ -1,20 +1,29 @@
-## Invesier App Overview 📊
+## 📈 Invesier App - Investment & Portfolio Tracker
 
 ![Image](https://github.com/user-attachments/assets/19f2f4a4-bd9b-433d-86f1-f6ff01628b66)
 
-# 📈 Invesier App - Investment & Portfolio Tracker
-
 # 🚀 Features
-* **Stock Tracking:** Monitor real-time stock market data and financial updates.
-* **Portfolio Management:** View and manage investment portfolios with a clear overview of assets.
-* **Interactive Charts:** Visual representation of market trends and stock performance.
-* **Market Insights:** Access key financial metrics and news related to investments.
-* **Clean UI:** Professional and modern interface designed for financial clarity.
+
+**Stock Tracking:** Monitor real-time stock market data and financial updates using external APIs.
+
+**Portfolio Management:** A comprehensive view to manage and track investment assets.
+
+**Dynamic Theming:** Support for Light & Dark modes with a seamless toggle experience.
+
+**Multi-language Support:** Full Localization support, allowing users to switch between different languages.
+
+**Interactive Charts:** Visual charts representing market trends and stock performance.
+
+**Clean UI:** A professional and modern interface designed for financial clarity.
 
 # 🛠️ Tech Stack & Tools
-* **State Management:** Cubit (for reactive and efficient state handling).
-* **Networking:** Dio (for seamless integration with financial APIs).
-* **Architecture:** Clean Architecture (maintaining separation of concerns and scalability).
-* **Navigation:** Modular routing for smooth transitions between investment screens.
-* **UI Components:** Custom charts and financial data tables.
 
+**State Management:** Cubit (Flutter Bloc) for efficient and reactive state handling.
+
+**Networking:** Dio for robust communication with financial data APIs.
+
+**Architecture:** Clean Architecture for a scalable and maintainable codebase.
+
+**Theming:** Flutter Theme Data for managing Light/Dark modes.
+
+**Localization:** Flutter Localization (L10n) for multi-language support.
