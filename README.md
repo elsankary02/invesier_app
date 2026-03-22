@@ -2,28 +2,43 @@
 
 ![Image](https://github.com/user-attachments/assets/19f2f4a4-bd9b-433d-86f1-f6ff01628b66)
 
-# 🚀 Features
+# 📈 Invesier App - Investment & Portfolio Tracker
 
-**Stock Tracking:** Monitor real-time stock market data and financial updates using external APIs.
+A high-performance financial application built with **Flutter**, designed to empower users with real-time stock market tracking, portfolio management, and insightful financial data visualization.
 
-**Portfolio Management:** A comprehensive view to manage and track investment assets.
+---
 
-**Dynamic Theming:** Support for Light & Dark modes with a seamless toggle experience.
+## 🚀 Features
 
-**Multi-language Support:** Full Localization support, allowing users to switch between different languages.
+* **Stock Tracking:** Monitor real-time stock market data and financial updates via secure APIs.
+* **Portfolio Management:** A centralized dashboard to manage and analyze your investment assets efficiently.
+* **Interactive Charts:** Advanced visual data representation for market trends and asset performance.
+* **Dynamic Theming:** High-quality support for **Light & Dark** modes with a fluid toggle experience.
+* **Multi-language Support:** Integrated **Localization (L10n)** to serve a global financial audience.
+* **Clean UI/UX:** A professional, modern, and dark-themed interface optimized for financial clarity.
 
-**Interactive Charts:** Visual charts representing market trends and stock performance.
+---
 
-**Clean UI:** A professional and modern interface designed for financial clarity.
+## 🛠️ Tech Stack & Tools
 
-# 🛠️ Tech Stack & Tools
+* **State Management:** **Riverpod** – High-performance, reactive, and testable state management for a modern financial experience.
+* **Architecture:** **Clean Architecture** – Strictly following the separation of concern principles (Data, Domain, Presentation).
+* **Networking:** **Dio** – Robust and efficient communication with financial data APIs.
+* **Dependency Injection:** Powered by **Riverpod’s** flexible and intuitive provider system.
+* **Theming:** Integrated **Flutter Theme Data** for a polished Dark/Light mode experience.
+* **Localization:** Full **Multi-language support (L10n)** to serve a global audience.
 
-**State Management:** Cubit (Flutter Bloc) for efficient and reactive state handling.
+---
 
-**Networking:** Dio for robust communication with financial data APIs.
+## 📥 Getting Started & Installation
 
-**Architecture:** Clean Architecture for a scalable and maintainable codebase.
+To run Invesier on your local machine, follow these steps:
 
-**Theming:** Flutter Theme Data for managing Light/Dark modes.
+### Prerequisites
+* Flutter SDK (Latest Version)
+* Access to a Financial Data API (Optional for full functionality)
 
-**Localization:** Flutter Localization (L10n) for multi-language support.
+### Steps
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/elsankry02/invesier_app.git
