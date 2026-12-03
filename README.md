@@ -1,56 +1,104 @@
-## 📈 Invesier App - Investment & Portfolio Tracker
+ <div align="center">
 
-![Image](https://github.com/user-attachments/assets/19f2f4a4-bd9b-433d-86f1-f6ff01628b66)
+# 📈 Invesier – Investment & Portfolio Tracker
 
-# 📈 Invesier App - Investment & Portfolio Tracker
+**A Modern Investment and Portfolio Tracking Application Built with Flutter**
 
-Invesier is not just a standard financial tracker; it is a comprehensive investment ecosystem built with Flutter to bridge the gap between complex market data and user-friendly mobile experiences. The application is specifically engineered for modern investors who require high-precision tools to monitor the global stock market and manage their wealth with confidence.
+Invesier is a mobile application designed to help users explore financial market information, track investments, and manage their portfolios through a modern and intuitive interface.
 
-By leveraging Real-Time Data Streams and Advanced Financial APIs, Invesier provides an all-in-one platform where users can track live price actions, analyze historical market trends through high-fidelity interactive charts, and maintain a digital record of their diverse investment portfolios.
+The application focuses on presenting financial information in a clear and accessible way, combining portfolio tracking, market insights, and interactive data visualization in one mobile experience.
 
-The core philosophy of Invesier lies in Financial Clarity. Every UI element is meticulously designed to reduce cognitive load, allowing users to make informed decisions quickly. Whether you are a long-term investor or a daily market observer, Invesier offers the scalability and performance needed to stay ahead in the fast-paced world of finance.
+![Invesier App Showcase](assets/image/invesier-showcase.png)
+
+![Flutter](https://img.shields.io/badge/Flutter-Mobile%20Development-02569B?logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-Programming%20Language-0175C2?logo=dart&logoColor=white)
+![Riverpod](https://img.shields.io/badge/Riverpod-State%20Management-00A6C7)
+![AutoRoute](https://img.shields.io/badge/AutoRoute-Navigation-6B4EFF)
+
+</div>
 
 ---
 
-## 🚀 Features
+## ✨ Features
 
-* **Stock Tracking:** Monitor real-time stock market data and financial updates via secure APIs.
-* **Portfolio Management:** A centralized dashboard to manage and analyze your investment assets efficiently.
-* **Interactive Charts:** Advanced visual data representation for market trends and asset performance.
-* **Dynamic Theming:** High-quality support for **Light & Dark** modes with a fluid toggle experience.
-* **Multi-language Support:** Integrated **Localization (L10n)** to serve a global financial audience.
-* **Clean UI/UX:** A professional, modern, and dark-themed interface optimized for financial clarity.
+- **Stock Tracking:** Explore stock market information and follow financial updates.
+- **Portfolio Management:** Organize and monitor investment assets in one place.
+- **Interactive Charts:** Visualize financial data and explore market trends.
+- **Dynamic Theming:** Switch between Light and Dark modes.
+- **Multi-language Support:** Localized application experience.
+- **Modern UI/UX:** Clean layouts and intuitive navigation designed for a better user experience.
 
 ---
 
 ## 🛠️ Tech Stack & Tools
 
-* **State Management:** **Riverpod** – High-performance, reactive, and testable state management for a modern financial experience.
-* **Architecture:** **Clean Architecture** – Strictly following the separation of concern principles (Data, Domain, Presentation).
-* **Networking:** **Dio** – Robust and efficient communication with financial data APIs.
-* **Dependency Injection:** Powered by **Riverpod’s** flexible and intuitive provider system.
-* **Theming:** Integrated **Flutter Theme Data** for a polished Dark/Light mode experience.
-* **Localization:** Full **Multi-language support (L10n)** to serve a global audience.
+| Technology | Purpose |
+|---|---|
+| Flutter & Dart | Cross-platform mobile development |
+| Riverpod | State management |
+| AutoRoute | Navigation and routing |
+| Flutter Localization | Internationalization and localization |
+| Shared Preferences | Local preferences storage |
+| Cached Network Image | Network image loading and caching |
 
 ---
 
 ## 📱 Download the App
 
-Experience the full power of **Invesier** directly on your Android device:
+Experience Invesier on your Android device:
 
-* **Google Play Store:** [🔗 Invesier on Google Play](https://play.google.com/store/apps/details?id=com.reyada.invesier)
+- **Google Play:** [Invesier on Google Play](https://play.google.com/store/apps/details?id=com.reyada.invesier)
 
 ---
 
-## 📥 Getting Started & Installation
+## 📥 Getting Started
 
-To run Invesier on your local machine, follow these steps:
+Follow these steps to run the project locally.
 
 ### Prerequisites
-* Flutter SDK (Latest Version)
-* Access to a Financial Data API (Optional for full functionality)
 
-### Steps
-1. **Clone the repository:**
+- Flutter SDK
+- Dart SDK
+- Android Studio or Visual Studio Code
+
+### Installation
+
+1. Clone the repository:
+
    ```bash
-   git clone https://github.com/elsankry02/invesier_app.git
+   git clone https://github.com/elsankary02/invesier_app.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd invesier_app
+   ```
+
+3. Install the dependencies:
+
+   ```bash
+   flutter pub get
+   ```
+
+4. Run the application:
+
+   ```bash
+   flutter run
+   ```
+
+---
+
+## 👨‍💻 Author
+
+**Mohamed Ibrahim**
+
+- GitHub: [@elsankary02](https://github.com/elsankary02)
+
+---
+
+<div align="center">
+
+**Built with Flutter 📈**
+
+</div>
