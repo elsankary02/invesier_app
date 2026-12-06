@@ -8,7 +8,10 @@ Invesier is a mobile application designed to help users explore financial market
 
 The application focuses on presenting financial information in a clear and accessible way, combining portfolio tracking, market insights, and interactive data visualization in one mobile experience.
 
-![Invesier App Showcase](assets/image/invesier-showcase.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/image/invesier-dark.svg">
+  <img alt="Invesier App Showcase" src="assets/image/invesier-light.svg" width="100%">
+</picture>
 
 ![Flutter](https://img.shields.io/badge/Flutter-Mobile%20Development-02569B?logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-Programming%20Language-0175C2?logo=dart&logoColor=white)
