@@ -6,8 +6,6 @@
 
 Invesier is a mobile application designed to help users explore financial market information, track investments, and manage their portfolios through a modern and intuitive interface.
 
-The application focuses on presenting financial information in a clear and accessible way, combining portfolio tracking, market insights, and interactive data visualization in one mobile experience.
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/image/invesier-dark.svg">
   <img alt="Invesier App Showcase" src="assets/image/invesier-light.svg" width="100%">
